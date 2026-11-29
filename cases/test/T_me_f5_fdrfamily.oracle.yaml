@@ -1,0 +1,10 @@
+case_id: T_me_f5_fdrfamily
+fault_family: F5
+injection_patch: P_F5_META_FDR_FAMILY
+root_ids:
+- meta_fdr
+withheld_checks: []
+fixed_code:
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

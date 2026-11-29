@@ -1,0 +1,17 @@
+case_id: V2-54d93046ba7b
+fault_family: F4+F1
+withheld_checks:
+- export_matrix
+- read_counts
+fixed_code:
+  export_matrix: tasks/qc.py:export_matrix@fixed
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+root_ids:
+- export_matrix
+- read_counts
+template_id: COMP:P_F4_ALLELE_FLIP+P_F1_EXPORT_SCHEMA
+injection_patches:
+- P_F4_ALLELE_FLIP
+- P_F1_EXPORT_SCHEMA
+wellposed_attempts: 0

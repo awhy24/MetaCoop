@@ -1,0 +1,14 @@
+case_id: V2-37755acd6636
+fault_family: F3+F3
+withheld_checks:
+- freq_check
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+root_ids:
+- freq_check
+template_id: SEMPATCH:coverage_threshold=20+P_F3_ZERO_FILL
+changed_semantics:
+- coverage_threshold
+injection_patch: P_F3_ZERO_FILL
+wellposed_attempts: 0

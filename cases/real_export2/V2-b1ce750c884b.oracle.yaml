@@ -1,0 +1,13 @@
+case_id: V2-b1ce750c884b
+fault_family: F1
+withheld_checks:
+- export_matrix
+fixed_code:
+  export_matrix: tasks/qc.py:export_matrix@fixed
+implicated: []
+root_ids:
+- export_matrix
+template_id: PATCH:P_F1_EXPORT_SCHEMA
+injection_patch: P_F1_EXPORT_SCHEMA
+dataset_id: real_export_remote_run006_contig2
+wellposed_attempts: 0

@@ -1,0 +1,12 @@
+case_id: V2-6c6abc06abd9
+fault_family: F4
+withheld_checks:
+- calibrate_effects
+fixed_code:
+  calibrate_effects: tasks/meta.py:calibrate_effects@fixed
+implicated: []
+root_ids:
+- calibrate_effects
+template_id: PATCH:P_F4_CALIBRATE_NO_FLIP
+injection_patch: P_F4_CALIBRATE_NO_FLIP
+wellposed_attempts: 0

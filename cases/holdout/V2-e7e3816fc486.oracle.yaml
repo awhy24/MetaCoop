@@ -1,0 +1,15 @@
+case_id: V2-e7e3816fc486
+fault_family: F4+F1
+withheld_checks: []
+fixed_code:
+  fdr: tasks/association.py:fdr@fixed
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+root_ids:
+- fdr
+- model_fit
+template_id: COMP:P_F4_ASSOC_EFFECT_DIRECTION+P_F1_ASSOC_STATUS
+injection_patches:
+- P_F4_ASSOC_EFFECT_DIRECTION
+- P_F1_ASSOC_STATUS
+wellposed_attempts: 3

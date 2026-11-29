@@ -1,0 +1,88 @@
+workflow_id: meta
+version: 1
+dataset_id: synthetic_fixed_seed
+split: dev
+seed: 20261125
+env_version: env/metacoop-python311
+semantics:
+  cohort_set: [A, B, C]
+  reference_version: uhgg_v3.0
+  calibration_allele: alt
+  effect_direction: alt_effect
+  effect_scale: log_odds
+  test_family: estimable_meta_sites
+  filter_order: calibration_then_meta_then_bh
+  discovery_q: 0.05
+artifacts:
+  effects_raw@1: { schema_ref: effects/v1 }
+  effects@1: { schema_ref: effects/v1 }
+  harmonized@1: { schema_ref: effects/v1 }
+  calibrated@1: { schema_ref: effects/v1 }
+  merge_report@1: { schema_ref: record/v1 }
+  meta_effects@1: { schema_ref: meta/v1 }
+  meta_hetero@1: { schema_ref: meta/v1 }
+  meta_q@1: { schema_ref: meta/v1 }
+  meta_report@1: { schema_ref: record/v1 }
+tasks:
+  - id: read_effects
+    code_version: tasks/meta.py:read_effects@1
+    inputs: [effects_raw@1]
+    outputs: [effects@1]
+    projection:
+      reference_version: cohort_ABC
+      effect_scale: cohort_ABC
+    contracts: [K03, K05]
+  - id: harmonize_alleles
+    code_version: tasks/meta.py:harmonize_alleles@1
+    inputs: [effects@1]
+    outputs: [harmonized@1]
+    projection:
+      reference_version: cohort_ABC
+      effect_scale: cohort_ABC
+    contracts: [K03]
+  - id: calibrate_effects
+    code_version: tasks/meta.py:calibrate_effects@1
+    inputs: [harmonized@1]
+    outputs: [calibrated@1]
+    projection:
+      calibration_allele: cohort_ABC
+      effect_direction: cohort_ABC
+      effect_scale: cohort_ABC
+    contracts: [K05, K09]
+  - id: mergeable_check
+    code_version: tasks/meta.py:mergeable_check@1
+    inputs: [calibrated@1]
+    outputs: [merge_report@1]
+    projection: { effect_scale: cohort_ABC }
+  - id: meta_analysis
+    code_version: tasks/meta.py:meta_analysis@1
+    inputs: [calibrated@1]
+    outputs: [meta_effects@1]
+    projection: { effect_scale: cohort_ABC }
+  - id: heterogeneity
+    code_version: tasks/meta.py:heterogeneity@1
+    inputs: [meta_effects@1]
+    outputs: [meta_hetero@1]
+    projection: { effect_scale: cohort_ABC }
+  - id: meta_fdr
+    code_version: tasks/meta.py:meta_fdr@1
+    inputs: [meta_effects@1]
+    outputs: [meta_q@1]
+    projection:
+      test_family: cohort_ABC
+      filter_order: cohort_ABC
+    contracts: [K06, K11]
+  - id: meta_report
+    code_version: tasks/meta.py:meta_report@1
+    inputs: [meta_q@1, merge_report@1]
+    outputs: [meta_report@1]
+    projection: { effect_scale: cohort_ABC }
+control:
+  - [read_effects, harmonize_alleles]
+  - [harmonize_alleles, calibrate_effects]
+  - [calibrate_effects, mergeable_check]
+  - [calibrate_effects, meta_analysis]
+  - [meta_analysis, heterogeneity]
+  - [meta_analysis, meta_fdr]
+  - [heterogeneity, meta_report]
+  - [meta_fdr, meta_report]

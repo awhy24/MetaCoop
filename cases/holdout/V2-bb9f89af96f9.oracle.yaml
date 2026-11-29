@@ -1,0 +1,12 @@
+case_id: V2-bb9f89af96f9
+fault_family: F4
+withheld_checks:
+- harmonize_alleles
+fixed_code:
+  harmonize_alleles: tasks/meta.py:harmonize_alleles@fixed
+implicated: []
+root_ids:
+- harmonize_alleles
+template_id: PATCH:P_F4_HARMONIZE_SWAP_NOFLIP
+injection_patch: P_F4_HARMONIZE_SWAP_NOFLIP
+wellposed_attempts: 0

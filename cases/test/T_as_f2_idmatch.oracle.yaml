@@ -1,0 +1,10 @@
+case_id: T_as_f2_idmatch
+fault_family: F2
+injection_patch: P_F2_ID_MATCH_POSITIONAL
+root_ids:
+- id_match
+withheld_checks: []
+fixed_code:
+  id_match: tasks/association.py:id_match@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

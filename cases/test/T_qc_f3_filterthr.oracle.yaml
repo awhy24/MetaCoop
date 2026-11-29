@@ -1,0 +1,11 @@
+case_id: T_qc_f3_filterthr
+fault_family: F3
+injection_patch: P_F3_FILTER_THRESHOLD
+root_ids:
+- filter_sites
+withheld_checks:
+- filter_sites
+fixed_code:
+  filter_sites: tasks/qc.py:filter_sites@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

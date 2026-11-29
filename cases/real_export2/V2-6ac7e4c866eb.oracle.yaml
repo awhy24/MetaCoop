@@ -1,0 +1,18 @@
+case_id: V2-6ac7e4c866eb
+fault_family: F2+F1
+withheld_checks:
+- export_matrix
+- sample_dedup
+fixed_code:
+  export_matrix: tasks/qc.py:export_matrix@fixed
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+root_ids:
+- export_matrix
+- sample_dedup
+template_id: COMP:P_F2_DEDUP_KEY+P_F1_EXPORT_SCHEMA
+injection_patches:
+- P_F2_DEDUP_KEY
+- P_F1_EXPORT_SCHEMA
+dataset_id: real_export_remote_run006_contig2
+wellposed_attempts: 0

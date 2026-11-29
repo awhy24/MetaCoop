@@ -1,0 +1,14 @@
+case_id: T_qc_comp_zf_filter
+fault_family: F3
+injection_patch: P_COMP_QC
+root_ids:
+- filter_sites
+- freq_check
+withheld_checks:
+- freq_check
+- filter_sites
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+  filter_sites: tasks/qc.py:filter_sites@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

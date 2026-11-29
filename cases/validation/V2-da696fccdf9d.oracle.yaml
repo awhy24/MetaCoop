@@ -1,0 +1,9 @@
+case_id: V2-da696fccdf9d
+fault_family: F7
+withheld_checks: []
+fixed_code: {}
+implicated:
+- meta_fdr
+root_ids: []
+template_id: RULE:v2@meta
+wellposed_attempts: 0

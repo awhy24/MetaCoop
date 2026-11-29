@@ -1,0 +1,20 @@
+case_id: C001_f3_zero_fill
+workflow_id: qc
+dataset_id: synthetic_fixed_seed
+split: dev
+seed: 20261125
+fault_family: F3
+severity: silent
+withheld_checks: [freq_check]
+target_semantics:
+  join_mode: by_sample_id
+  frequency_definition: alt_count/depth
+  coverage_threshold: 5
+  missing_strategy: na_not_zero
+  reference_version: uhgg_v3.0
+expected_artifacts: [qc_freq@1, missing_report@1, filtered_freq@1, freq_matrix@1, qc_summary@1]
+expected_checks: [K02, K01, K03]
+allowed_tolerance: 0.0
+budget:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3

@@ -1,0 +1,11 @@
+case_id: V2-fc2e366cdfb4
+fault_family: F3
+withheld_checks: []
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+root_ids:
+- freq_check
+template_id: PATCH:P_F3_CALLABLE_MISLABEL
+injection_patch: P_F3_CALLABLE_MISLABEL
+wellposed_attempts: 0

@@ -1,0 +1,9 @@
+case_id: V2-0c089d6328f4
+fault_family: none
+withheld_checks: []
+fixed_code: {}
+implicated: []
+root_ids: []
+template_id: CLEAN@meta
+independent_truth: clean control：不误报、不改写
+wellposed_attempts: 0

@@ -1,0 +1,16 @@
+case_id: V2-f43542dd4206
+fault_family: F3+F5
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  fdr: tasks/association.py:fdr@fixed
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+implicated: []
+root_ids:
+- fdr
+- read_qc_freq
+template_id: COMP:P_F3_ASSOC_ZERO_FILL+P_F5_FDR_FAMILY
+injection_patches:
+- P_F3_ASSOC_ZERO_FILL
+- P_F5_FDR_FAMILY
+wellposed_attempts: 1

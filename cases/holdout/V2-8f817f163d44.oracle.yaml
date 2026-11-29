@@ -1,0 +1,14 @@
+case_id: V2-8f817f163d44
+fault_family: F5+F3
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+implicated: []
+root_ids:
+- read_qc_freq
+template_id: SEMPATCH:min_samples=20+P_F3_ASSOC_ZERO_FILL
+changed_semantics:
+- min_samples
+injection_patch: P_F3_ASSOC_ZERO_FILL
+wellposed_attempts: 3

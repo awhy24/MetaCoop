@@ -1,0 +1,16 @@
+case_id: V2-be2f425b1f30
+fault_family: F4+F5
+withheld_checks:
+- harmonize_alleles
+fixed_code:
+  harmonize_alleles: tasks/meta.py:harmonize_alleles@fixed
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+implicated: []
+root_ids:
+- harmonize_alleles
+- meta_fdr
+template_id: COMP:P_F4_HARMONIZE_SWAP_NOFLIP+P_F5_META_NOCORR
+injection_patches:
+- P_F4_HARMONIZE_SWAP_NOFLIP
+- P_F5_META_NOCORR
+wellposed_attempts: 0

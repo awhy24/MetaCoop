@@ -1,0 +1,82 @@
+workflow_id: qc
+version: 1
+dataset_id: synthetic_fixed_seed
+split: dev
+seed: 20261125
+env_version: env/metacoop-python311
+semantics:
+  join_mode: by_sample_id
+  frequency_definition: alt_count/depth
+  coverage_threshold: 5
+  missing_strategy: na_not_zero
+  reference_version: uhgg_v3.0
+artifacts:
+  raw_counts@1: { schema_ref: counts/v1 }
+  counts@1: { schema_ref: counts/v1 }
+  schema_report@1: { schema_ref: record/v1 }
+  dedup_counts@1: { schema_ref: counts/v1 }
+  dedup_report@1: { schema_ref: record/v1 }
+  qc_freq@1: { schema_ref: qc_freq/v1 }
+  missing_report@1: { schema_ref: record/v1 }
+  filtered_freq@1: { schema_ref: qc_freq/v1 }
+  freq_matrix@1: { schema_ref: matrix/v1 }
+  qc_summary@1: { schema_ref: record/v1 }
+tasks:
+  - id: read_counts
+    code_version: tasks/qc.py:read_counts@1
+    inputs: [raw_counts@1]
+    outputs: [counts@1]
+    projection: { join_mode: cohort_A }
+    contracts: [K01, K03]
+  - id: schema_check
+    code_version: tasks/qc.py:schema_check@1
+    inputs: [counts@1]
+    outputs: [schema_report@1]
+    projection: { reference_version: cohort_A }
+  - id: sample_dedup
+    code_version: tasks/qc.py:sample_dedup@1
+    inputs: [counts@1, schema_report@1]
+    outputs: [dedup_counts@1, dedup_report@1]
+    projection: { join_mode: cohort_A }
+    contracts:
+      dedup_counts@1: [K01]
+  - id: freq_check
+    code_version: tasks/qc.py:freq_check@1
+    inputs: [dedup_counts@1]
+    outputs: [qc_freq@1]
+    projection:
+      coverage_threshold: cohort_A
+      frequency_definition: cohort_A
+      missing_strategy: cohort_A
+    contracts: [K02, K10, K14]
+  - id: missing_stats
+    code_version: tasks/qc.py:missing_stats@1
+    inputs: [qc_freq@1]
+    outputs: [missing_report@1]
+    projection: { missing_strategy: cohort_A }
+  - id: filter_sites
+    code_version: tasks/qc.py:filter_sites@1
+    inputs: [qc_freq@1, missing_report@1]
+    outputs: [filtered_freq@1]
+    projection:
+      coverage_threshold: cohort_A
+      missing_strategy: cohort_A
+    contracts: [K02, K13]
+  - id: export_matrix
+    code_version: tasks/qc.py:export_matrix@1
+    inputs: [filtered_freq@1]
+    outputs: [freq_matrix@1]
+    projection: { frequency_definition: cohort_A }
+  - id: summarize
+    code_version: tasks/qc.py:summarize@1
+    inputs: [freq_matrix@1, missing_report@1, dedup_report@1]
+    outputs: [qc_summary@1]
+    projection: { coverage_threshold: cohort_A }
+control:
+  - [read_counts, schema_check]
+  - [schema_check, sample_dedup]
+  - [sample_dedup, freq_check]
+  - [freq_check, missing_stats]
+  - [missing_stats, filter_sites]
+  - [filter_sites, export_matrix]
+  - [export_matrix, summarize]

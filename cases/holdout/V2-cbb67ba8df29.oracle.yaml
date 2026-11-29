@@ -1,0 +1,13 @@
+case_id: V2-cbb67ba8df29
+fault_family: F5+F5
+withheld_checks: []
+fixed_code:
+  fdr: tasks/association.py:fdr@fixed
+implicated: []
+root_ids:
+- fdr
+template_id: SEMPATCH:min_samples=46+P_F5_FDR_FAMILY
+changed_semantics:
+- min_samples
+injection_patch: P_F5_FDR_FAMILY
+wellposed_attempts: 2

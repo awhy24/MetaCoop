@@ -1,0 +1,17 @@
+case_id: V2-820e2058a4c6
+fault_family: F3+F2
+withheld_checks:
+- freq_check
+- sample_dedup
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+root_ids:
+- freq_check
+- sample_dedup
+template_id: COMP:P_F3_ZERO_FILL+P_F2_DEDUP_KEY
+injection_patches:
+- P_F3_ZERO_FILL
+- P_F2_DEDUP_KEY
+wellposed_attempts: 0

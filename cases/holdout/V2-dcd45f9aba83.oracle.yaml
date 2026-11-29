@@ -1,0 +1,12 @@
+case_id: V2-dcd45f9aba83
+fault_family: F3
+withheld_checks:
+- freq_check
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+root_ids:
+- freq_check
+template_id: PATCH:P_F3_ZERO_FILL
+injection_patch: P_F3_ZERO_FILL
+wellposed_attempts: 0

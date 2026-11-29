@@ -1,0 +1,16 @@
+case_id: V2-4a79fcacdedb
+fault_family: F3+F4
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+implicated: []
+root_ids:
+- model_fit
+- read_qc_freq
+template_id: COMP:P_F3_ASSOC_ZERO_FILL+P_F4_ASSOC_EFFECT_DIRECTION
+injection_patches:
+- P_F3_ASSOC_ZERO_FILL
+- P_F4_ASSOC_EFFECT_DIRECTION
+wellposed_attempts: 0

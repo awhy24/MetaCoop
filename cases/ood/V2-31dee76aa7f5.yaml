@@ -1,0 +1,36 @@
+case_id: V2-31dee76aa7f5
+workflow_id: association
+dataset_id: synthetic_v2_seeded
+split: ood
+seed: 20261126
+generator_seed: 20280986
+fault_family: none
+severity: clean
+withheld_checks: []
+target_semantics:
+  join_mode: by_sample_id
+  outcome_type: continuous
+  primary_model: dosage
+  responder_definition: not_applicable_continuous
+  model_event_direction: alt_increases
+  effect_scale: mean_diff
+  frequency_definition: alt_count/depth
+  missing_strategy: na_not_zero
+  coverage_threshold: 5
+  reference_version: uhgg_v3.0
+  test_family: estimable_primary_model_sites
+  filter_order: inclusion_then_association_then_bh
+  discovery_q: 0.05
+  covariate_model_version: cov_v1
+  inclusion_criteria: complete_cases_with_outcome_and_covariates
+  min_samples: 8
+  min_carriers: 3
+  min_noncarriers: 3
+  min_outcome_events: 3
+  min_outcome_non_events: 3
+expected_artifacts: []
+expected_checks: []
+allowed_tolerance: 0.0
+budget:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3

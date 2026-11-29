@@ -1,0 +1,11 @@
+case_id: V2-8078d6f82c2a
+fault_family: F4
+withheld_checks: []
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+root_ids:
+- model_fit
+template_id: PATCH:P_F4_ASSOC_EFFECT_DIRECTION
+injection_patch: P_F4_ASSOC_EFFECT_DIRECTION
+wellposed_attempts: 1

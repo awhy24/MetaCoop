@@ -1,0 +1,13 @@
+case_id: T_as_comp_zf_flip
+fault_family: F5
+injection_patch: P_COMP_ASSOC
+root_ids:
+- model_fit
+- read_qc_freq
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

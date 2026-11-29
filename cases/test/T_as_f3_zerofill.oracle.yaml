@@ -1,0 +1,11 @@
+case_id: T_as_f3_zerofill
+fault_family: F3
+injection_patch: P_F3_ASSOC_ZERO_FILL
+root_ids:
+- read_qc_freq
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

@@ -1,0 +1,16 @@
+case_id: V2-eba87c33f586
+fault_family: F4+F2
+withheld_checks:
+- calibrate_effects
+fixed_code:
+  calibrate_effects: tasks/meta.py:calibrate_effects@fixed
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- calibrate_effects
+- read_effects
+template_id: COMP:P_F4_CALIBRATE_NO_FLIP+P_F2_META_SITE_SHIFT
+injection_patches:
+- P_F4_CALIBRATE_NO_FLIP
+- P_F2_META_SITE_SHIFT
+wellposed_attempts: 0

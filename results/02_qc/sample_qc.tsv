@@ -1,0 +1,65 @@
+sample_id	cohort_id	n_profiled_species	n_eligible_species	n_qp_species	n_called_sites	n_confident_sites	sample_qc_pass	exclusion_reason
+ERR9830061	engineering_full_calls	1	1	1	3843	3843	1	
+ERR9830062	engineering_full_calls	1	1	1	2087	2086	1	
+ERR9830063	engineering_full_calls	1	1	1	13982	13979	1	
+ERR9830064	engineering_full_calls	1	0	0	72	72	0	no_quasi_phaseable_species
+ERR9830066	engineering_full_calls	1	1	1	8250	8250	1	
+ERR9830072	engineering_full_calls	1	0	0	0	0	0	insufficient_called_sites;no_quasi_phaseable_species
+ERR9830073	engineering_full_calls	1	0	0	44	44	0	no_quasi_phaseable_species
+ERR9830074	engineering_full_calls	1	0	0	20	20	0	no_quasi_phaseable_species
+ERR9830075	engineering_full_calls	1	1	1	7123	7121	1	
+ERR9830076	engineering_full_calls	1	1	1	25261	25261	1	
+ERR9830078	engineering_full_calls	1	1	1	13022	13020	1	
+ERR9830079	engineering_full_calls	1	1	1	8344	8344	1	
+ERR9830080	engineering_full_calls	1	1	1	5383	5383	1	
+ERR9830083	engineering_full_calls	1	0	0	25	25	0	no_quasi_phaseable_species
+ERR9830084	engineering_full_calls	1	1	1	4086	4084	1	
+ERR9830086	engineering_full_calls	1	0	0	1	1	0	no_quasi_phaseable_species
+ERR9830087	engineering_full_calls	1	1	1	2217	2215	1	
+ERR9830088	engineering_full_calls	1	1	1	18474	18474	1	
+ERR9830089	engineering_full_calls	1	1	1	8982	8982	1	
+ERR9830090	engineering_full_calls	1	1	1	8440	8440	1	
+ERR9830093	engineering_full_calls	1	1	1	20678	20674	1	
+ERR9830095	engineering_full_calls	1	1	1	5824	5824	1	
+ERR9830096	engineering_full_calls	1	0	0	16	16	0	no_quasi_phaseable_species
+ERR9830102	engineering_full_calls	1	1	1	401	399	1	
+ERR9830105	engineering_full_calls	1	0	0	0	0	0	insufficient_called_sites;no_quasi_phaseable_species
+ERR9830106	engineering_full_calls	1	1	1	20986	17624	1	
+ERR9830107	engineering_full_calls	1	1	1	31992	31992	1	
+ERR9830109	engineering_full_calls	1	0	0	0	0	0	insufficient_called_sites;no_quasi_phaseable_species
+ERR9830110	engineering_full_calls	1	0	0	8	8	0	no_quasi_phaseable_species
+ERR9830118	engineering_full_calls	1	1	1	15877	15877	1	
+ERR9830120	engineering_full_calls	1	1	1	1279	1279	1	
+ERR9830123	engineering_full_calls	1	1	1	3536	3536	1	
+ERR9830125	engineering_full_calls	1	0	0	0	0	0	insufficient_called_sites;no_quasi_phaseable_species
+ERR9830127	engineering_full_calls	1	1	1	14464	14460	1	
+ERR9830128	engineering_full_calls	1	1	1	4125	4124	1	
+ERR9830129	engineering_full_calls	1	1	1	26523	26523	1	
+ERR9830130	engineering_full_calls	1	1	1	103	103	1	
+ERR9830131	engineering_full_calls	1	1	1	6194	6194	1	
+ERR9830134	engineering_full_calls	1	0	0	23	23	0	no_quasi_phaseable_species
+ERR9830135	engineering_full_calls	1	1	1	7244	7244	1	
+ERR9830137	engineering_full_calls	1	1	1	20906	20906	1	
+ERR9830139	engineering_full_calls	1	0	0	9	7	0	no_quasi_phaseable_species
+ERR9830140	engineering_full_calls	1	1	1	623	623	1	
+ERR9830142	engineering_full_calls	1	1	1	20785	20785	1	
+ERR9830143	engineering_full_calls	1	1	1	15527	15525	1	
+ERR9830144	engineering_full_calls	1	1	1	2488	2488	1	
+ERR9830148	engineering_full_calls	1	0	0	10	10	0	no_quasi_phaseable_species
+ERR9830150	engineering_full_calls	1	1	1	2392	2392	1	
+ERR9830151	engineering_full_calls	1	1	1	20150	20145	1	
+ERR9830152	engineering_full_calls	1	1	1	12064	12064	1	
+ERR9830154	engineering_full_calls	1	1	1	13388	13385	1	
+ERR9830156	engineering_full_calls	1	0	0	86	81	0	no_quasi_phaseable_species
+ERR9830159	engineering_full_calls	1	1	1	1472	1472	1	
+ERR9830161	engineering_full_calls	1	1	1	6587	6585	1	
+ERR9830162	engineering_full_calls	1	1	1	13022	13019	1	
+ERR9830163	engineering_full_calls	1	1	1	1254	1254	1	
+ERR9830164	engineering_full_calls	1	1	1	31541	31537	1	
+ERR9830168	engineering_full_calls	1	1	1	604	604	1	
+ERR9830169	engineering_full_calls	1	0	0	10	10	0	no_quasi_phaseable_species
+ERR9830170	engineering_full_calls	1	0	0	68	68	0	no_quasi_phaseable_species
+ERR9830171	engineering_full_calls	1	1	1	8092	8090	1	
+ERR9830172	engineering_full_calls	1	1	1	3577	3577	1	
+ERR9830174	engineering_full_calls	1	1	1	25768	25768	1	
+ERR9830178	engineering_full_calls	1	1	1	1416	1416	1	

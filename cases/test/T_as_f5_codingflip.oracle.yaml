@@ -1,0 +1,10 @@
+case_id: T_as_f5_codingflip
+fault_family: F5
+injection_patch: P_F5_CODING_FLIP
+root_ids:
+- model_fit
+withheld_checks: []
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

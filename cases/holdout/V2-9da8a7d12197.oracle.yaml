@@ -1,0 +1,17 @@
+case_id: V2-9da8a7d12197
+fault_family: F3+F4
+withheld_checks:
+- freq_check
+- read_counts
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+root_ids:
+- freq_check
+- read_counts
+template_id: COMP:P_F3_ZERO_FILL+P_F4_ALLELE_FLIP
+injection_patches:
+- P_F3_ZERO_FILL
+- P_F4_ALLELE_FLIP
+wellposed_attempts: 0

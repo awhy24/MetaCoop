@@ -1,0 +1,17 @@
+case_id: V2-2fc33ac8ce72
+fault_family: F1+F5
+withheld_checks:
+- calibrate_effects
+- read_effects
+fixed_code:
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- meta_fdr
+- read_effects
+template_id: COMP:P_F1_INVALID_SE+P_F5_META_NOCORR
+injection_patches:
+- P_F1_INVALID_SE
+- P_F5_META_NOCORR
+wellposed_attempts: 1

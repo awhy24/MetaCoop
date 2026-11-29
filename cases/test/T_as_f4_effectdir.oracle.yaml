@@ -1,0 +1,10 @@
+case_id: T_as_f4_effectdir
+fault_family: F4
+injection_patch: P_F4_ASSOC_EFFECT_DIRECTION
+root_ids:
+- model_fit
+withheld_checks: []
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

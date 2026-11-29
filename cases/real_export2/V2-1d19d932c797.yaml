@@ -1,0 +1,30 @@
+case_id: V2-1d19d932c797
+workflow_id: qc
+dataset_id: real_export_remote_run006_contig2
+split: real_export2
+seed: 20261127
+generator_seed: 20261127
+fault_family: F3+F1
+severity: silent
+withheld_checks:
+- export_matrix
+target_semantics:
+  join_mode: by_sample_id
+  frequency_definition: alt_count/depth
+  coverage_threshold: 5
+  missing_strategy: na_not_zero
+  reference_version: uhgg_v3.0
+expected_artifacts: []
+expected_checks: []
+allowed_tolerance: 0.0
+budget:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3
+fault_semantics:
+  coverage_threshold: 10
+changed_semantics:
+- coverage_threshold
+data_overrides:
+  mode: real_export
+  real_max_sites: 300
+  real_max_samples: 64

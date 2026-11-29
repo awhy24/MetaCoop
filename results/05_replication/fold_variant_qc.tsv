@@ -1,0 +1,1 @@
+heldout_cohort	cohort_id	species_id	site_id	contig	position	ref	alt	n_samples_detected	n_observed	n_called	call_rate	n_ref	n_alt	n_mixed	n_low_confidence	n_unobserved	total_depth	total_alt_count	mean_alt_dosage	maf	track	variant_qc_pass	exclusion_reason

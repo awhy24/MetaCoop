@@ -1,0 +1,21 @@
+case_id: V2-29799a06b264
+workflow_id: qc
+dataset_id: synthetic_v2_seeded
+split: holdout
+seed: 20261126
+generator_seed: 20318275
+fault_family: none
+severity: clean
+withheld_checks: []
+target_semantics:
+  join_mode: by_sample_id
+  frequency_definition: alt_count/depth
+  coverage_threshold: 5
+  missing_strategy: na_not_zero
+  reference_version: uhgg_v3.0
+expected_artifacts: []
+expected_checks: []
+allowed_tolerance: 0.0
+budget:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3

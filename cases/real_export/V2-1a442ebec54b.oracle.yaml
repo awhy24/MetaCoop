@@ -1,0 +1,13 @@
+case_id: V2-1a442ebec54b
+fault_family: F4
+withheld_checks:
+- read_counts
+fixed_code:
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+root_ids:
+- read_counts
+template_id: PATCH:P_F4_ALLELE_FLIP
+injection_patch: P_F4_ALLELE_FLIP
+dataset_id: real_export_remote_run006
+wellposed_attempts: 0

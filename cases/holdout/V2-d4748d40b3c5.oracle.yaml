@@ -1,0 +1,12 @@
+case_id: V2-d4748d40b3c5
+fault_family: F3
+withheld_checks:
+- read_qc_freq
+fixed_code:
+  read_qc_freq: tasks/association.py:read_qc_freq@fixed
+implicated: []
+root_ids:
+- read_qc_freq
+template_id: PATCH:P_F3_ASSOC_ZERO_FILL
+injection_patch: P_F3_ASSOC_ZERO_FILL
+wellposed_attempts: 0

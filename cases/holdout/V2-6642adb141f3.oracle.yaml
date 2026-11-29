@@ -1,0 +1,11 @@
+case_id: V2-6642adb141f3
+fault_family: F5
+withheld_checks: []
+fixed_code:
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+implicated: []
+root_ids:
+- meta_fdr
+template_id: PATCH:P_F5_META_NOCORR
+injection_patch: P_F5_META_NOCORR
+wellposed_attempts: 0

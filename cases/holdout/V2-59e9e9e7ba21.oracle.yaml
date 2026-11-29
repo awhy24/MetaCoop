@@ -1,0 +1,13 @@
+case_id: V2-59e9e9e7ba21
+fault_family: F1
+withheld_checks:
+- read_effects
+- calibrate_effects
+fixed_code:
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- read_effects
+template_id: PATCH:P_F1_INVALID_SE
+injection_patch: P_F1_INVALID_SE
+wellposed_attempts: 11

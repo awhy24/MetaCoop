@@ -1,0 +1,11 @@
+case_id: V2-52403740ab6a
+fault_family: F7
+withheld_checks: []
+fixed_code: {}
+implicated:
+- freq_check
+- filter_sites
+root_ids: []
+template_id: RULE:v2@qc
+dataset_id: real_export_remote_run006_contig2
+wellposed_attempts: 0

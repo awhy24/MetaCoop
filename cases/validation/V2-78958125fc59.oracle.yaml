@@ -1,0 +1,15 @@
+case_id: V2-78958125fc59
+fault_family: F2+F5
+withheld_checks: []
+fixed_code:
+  id_match: tasks/association.py:id_match@fixed
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+root_ids:
+- id_match
+- model_fit
+template_id: COMP:P_F2_ID_MATCH_POSITIONAL+P_F5_CODING_FLIP
+injection_patches:
+- P_F2_ID_MATCH_POSITIONAL
+- P_F5_CODING_FLIP
+wellposed_attempts: 1

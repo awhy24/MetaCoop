@@ -1,0 +1,13 @@
+case_id: V2-775b992b8dc0
+fault_family: F5+F5
+withheld_checks: []
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+root_ids:
+- model_fit
+template_id: SEMPATCH:min_samples=46+P_F5_CODING_FLIP
+changed_semantics:
+- min_samples
+injection_patch: P_F5_CODING_FLIP
+wellposed_attempts: 2

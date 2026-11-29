@@ -1,0 +1,11 @@
+case_id: V2-52736c54fb48
+fault_family: F2
+withheld_checks: []
+fixed_code:
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- read_effects
+template_id: PATCH:P_F2_META_SITE_SHIFT
+injection_patch: P_F2_META_SITE_SHIFT
+wellposed_attempts: 0

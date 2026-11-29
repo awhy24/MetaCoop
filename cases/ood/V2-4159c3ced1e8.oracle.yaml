@@ -1,0 +1,14 @@
+case_id: V2-4159c3ced1e8
+fault_family: F3+F1
+withheld_checks:
+- export_matrix
+fixed_code:
+  export_matrix: tasks/qc.py:export_matrix@fixed
+implicated: []
+root_ids:
+- export_matrix
+template_id: SEMPATCH:coverage_threshold=30+P_F1_EXPORT_SCHEMA
+changed_semantics:
+- coverage_threshold
+injection_patch: P_F1_EXPORT_SCHEMA
+wellposed_attempts: 0

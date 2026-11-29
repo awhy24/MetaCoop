@@ -1,0 +1,18 @@
+case_id: V2-e827ebf7f0fb
+fault_family: F3+F2
+withheld_checks:
+- freq_check
+- sample_dedup
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+root_ids:
+- freq_check
+- sample_dedup
+template_id: COMP:P_F3_ZERO_FILL+P_F2_DEDUP_KEY
+injection_patches:
+- P_F3_ZERO_FILL
+- P_F2_DEDUP_KEY
+dataset_id: real_export_remote_run006_contig2
+wellposed_attempts: 0

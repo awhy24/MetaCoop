@@ -1,0 +1,11 @@
+case_id: V2-9aaaf659f7d3
+fault_family: F5
+withheld_checks: []
+fixed_code:
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+root_ids:
+- model_fit
+template_id: PATCH:P_F5_CODING_FLIP
+injection_patch: P_F5_CODING_FLIP
+wellposed_attempts: 0

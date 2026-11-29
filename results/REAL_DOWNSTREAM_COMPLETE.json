@@ -1,0 +1,32 @@
+{
+  "analysis_ready_records": 324065,
+  "annotation_species": [
+    {
+      "annotations": {
+        "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_006/S9/100144.annotations.tsv",
+        "sha256": "8906eca229e523620516300bdf4a46f59af9501b7b222378b64d2ae2f12492ec",
+        "size_bytes": 2851959
+      },
+      "parsed": {
+        "annotated_sites": 23127,
+        "sites": 23127,
+        "status": "complete"
+      },
+      "species_id": "100144",
+      "validation": {
+        "sites": 23127,
+        "status": "complete",
+        "vcf_records": 23127
+      }
+    }
+  ],
+  "association_records": 69381,
+  "grm_lmm_records": 69381,
+  "phenotype": "synthetic engineering only; no biological or disease interpretation",
+  "recovered_from": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005",
+  "samples": 47,
+  "scope": "Resume from completed normalization, QC and initial lineage; full association and actual snpEff",
+  "status": "pass",
+  "target_excluded_records": 69381,
+  "workers": 8
+}

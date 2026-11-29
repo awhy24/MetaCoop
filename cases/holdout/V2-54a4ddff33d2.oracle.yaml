@@ -1,0 +1,13 @@
+case_id: V2-54a4ddff33d2
+fault_family: F5+F2
+withheld_checks: []
+fixed_code:
+  id_match: tasks/association.py:id_match@fixed
+implicated: []
+root_ids:
+- id_match
+template_id: SEMPATCH:min_samples=20+P_F2_ID_MATCH_POSITIONAL
+changed_semantics:
+- min_samples
+injection_patch: P_F2_ID_MATCH_POSITIONAL
+wellposed_attempts: 0

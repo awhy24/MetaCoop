@@ -1,0 +1,384 @@
+{
+  "adapter": "gtpro_parsed_biallelic_counts_v1",
+  "inputs": {
+    "abundance": null,
+    "dictionary": {
+      "path": "[redacted]/variants_main.covered.hq.snp_dict.tsv",
+      "sha256": "fdfe5edbb6c88b16252f5d5ec5bd52efa27ebc531e463f8e3fa62c4964ede591",
+      "size_bytes": 2767429938
+    },
+    "manifest": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/parsed_manifest.tsv",
+      "sha256": "d8110bdaed76a26cdf5b2333b05d5f1699ca1df789ba02acd842ce4ca8bad582",
+      "size_bytes": 6880
+    },
+    "parsed": {
+      "ERR9830061": {
+        "path": "[redacted]/PRJEB53401/ERR9830061_parse.tsv",
+        "sha256": "ae7099c0a10ebc389c04afcc933d003cda31b36e7ebab2eb2b97f742818ad384",
+        "size_bytes": 140616566
+      },
+      "ERR9830062": {
+        "path": "[redacted]/PRJEB53401/ERR9830062_parse.tsv",
+        "sha256": "d471ebeaf55ff35aa8aaebd897450fdda81f7b7ca7f3db3183904ff9261986f4",
+        "size_bytes": 54498317
+      },
+      "ERR9830063": {
+        "path": "[redacted]/PRJEB53401/ERR9830063_parse.tsv",
+        "sha256": "734c3924c4b59a0c654428a564003d22096dae50371f30dac0c814af0b42277b",
+        "size_bytes": 68164243
+      },
+      "ERR9830064": {
+        "path": "[redacted]/PRJEB53401/ERR9830064_parse.tsv",
+        "sha256": "24f6d891b6aee3cd4d38011a839b02b4dab730625ab1d90943475eb565e3e052",
+        "size_bytes": 36685454
+      },
+      "ERR9830066": {
+        "path": "[redacted]/PRJEB53401/ERR9830066_parse.tsv",
+        "sha256": "36b0c359dd999117ef018bcea614d1ab38e3299c997f2eea3e540adb78d898b0",
+        "size_bytes": 48272770
+      },
+      "ERR9830072": {
+        "path": "[redacted]/PRJEB53401/ERR9830072_parse.tsv",
+        "sha256": "6f6e360e84ed5c8f3ecc6c5241239ed06158b41dbd40ed0bf9d1a9a9857650d1",
+        "size_bytes": 131331381
+      },
+      "ERR9830073": {
+        "path": "[redacted]/PRJEB53401/ERR9830073_parse.tsv",
+        "sha256": "20b6b7bd0dfcf2f556175ed3d972336f731799873c203ea2146066634a1e7557",
+        "size_bytes": 112958804
+      },
+      "ERR9830074": {
+        "path": "[redacted]/PRJEB53401/ERR9830074_parse.tsv",
+        "sha256": "e7b21bea61026385f0fc0105a297e9ac2cbebdc92ea67d4fd75b9d6c84117977",
+        "size_bytes": 94088298
+      },
+      "ERR9830075": {
+        "path": "[redacted]/PRJEB53401/ERR9830075_parse.tsv",
+        "sha256": "5cf9261c69117632eba9c25a7426c94c8eef32b55bd4d60d2d7ebca5bdc3db29",
+        "size_bytes": 65384637
+      },
+      "ERR9830076": {
+        "path": "[redacted]/PRJEB53401/ERR9830076_parse.tsv",
+        "sha256": "efd77c91f2ad1633f4c030be0960c21b4e224dfc68c3dba63f5c119d526d2aed",
+        "size_bytes": 92777432
+      },
+      "ERR9830078": {
+        "path": "[redacted]/PRJEB53401/ERR9830078_parse.tsv",
+        "sha256": "6737fbe2f09f8615afdb7402efa92a9f6eeca0e13e02dd1fe8f0f736058fd558",
+        "size_bytes": 31288446
+      },
+      "ERR9830079": {
+        "path": "[redacted]/PRJEB53401/ERR9830079_parse.tsv",
+        "sha256": "5d68749e73868d8d5c49e57d9370ad416ce78acf00e5fb75370c4886da47a8f3",
+        "size_bytes": 28054790
+      },
+      "ERR9830080": {
+        "path": "[redacted]/PRJEB53401/ERR9830080_parse.tsv",
+        "sha256": "7ab2dd2fd3a3f946071581ebe69080c58cdcf59e4b6b4bda379f19ce8314388d",
+        "size_bytes": 94579521
+      },
+      "ERR9830083": {
+        "path": "[redacted]/PRJEB53401/ERR9830083_parse.tsv",
+        "sha256": "b77a88be5e8f044e846b3d71731913e175e5eefd4f607d64bb290bec1151d9ea",
+        "size_bytes": 62891974
+      },
+      "ERR9830084": {
+        "path": "[redacted]/PRJEB53401/ERR9830084_parse.tsv",
+        "sha256": "cf7890c78c03e5c0c51e4d0c717dd65a67153d1f458b2f8ea853db8fceccf0e6",
+        "size_bytes": 99758859
+      },
+      "ERR9830086": {
+        "path": "[redacted]/PRJEB53401/ERR9830086_parse.tsv",
+        "sha256": "7e69745ebc256cc9481b9b252f978bae1a82335fdb8a91ec4f64ca5a6c04f94e",
+        "size_bytes": 70548933
+      },
+      "ERR9830087": {
+        "path": "[redacted]/PRJEB53401/ERR9830087_parse.tsv",
+        "sha256": "173b1ac686984668401634349d2d0bd9176e3797de70d868fc36c67ecae079a8",
+        "size_bytes": 105036390
+      },
+      "ERR9830088": {
+        "path": "[redacted]/PRJEB53401/ERR9830088_parse.tsv",
+        "sha256": "663afd5ca4e8fc6653b3e59a2bc5eecdd50a5e8f982d821a0dc256f23d29e744",
+        "size_bytes": 142655442
+      },
+      "ERR9830089": {
+        "path": "[redacted]/PRJEB53401/ERR9830089_parse.tsv",
+        "sha256": "2755a3dc0e6070d048c9bf0317de603f2cbdbbf70569a7f31c92ca721a9eedc9",
+        "size_bytes": 118431327
+      },
+      "ERR9830090": {
+        "path": "[redacted]/PRJEB53401/ERR9830090_parse.tsv",
+        "sha256": "b15e0efde153798936cc4d1a18d36a665739a0f7f8a7fd3e3f6971275e51271e",
+        "size_bytes": 86104681
+      },
+      "ERR9830093": {
+        "path": "[redacted]/PRJEB53401/ERR9830093_parse.tsv",
+        "sha256": "c3575c334c52a6cb15371104a52d3b8a1ca1359924d18d60ca8b0380b80c7495",
+        "size_bytes": 52193934
+      },
+      "ERR9830095": {
+        "path": "[redacted]/PRJEB53401/ERR9830095_parse.tsv",
+        "sha256": "6e9f287b6fa1be3b8f20090904350acf2695324d0f21a456fbc7c956b89b3a19",
+        "size_bytes": 101625021
+      },
+      "ERR9830096": {
+        "path": "[redacted]/PRJEB53401/ERR9830096_parse.tsv",
+        "sha256": "092eb0bdce1422ddded268a8ef52209c0353db41548651622606852277376ccd",
+        "size_bytes": 43307246
+      },
+      "ERR9830102": {
+        "path": "[redacted]/PRJEB53401/ERR9830102_parse.tsv",
+        "sha256": "614e122dcbafe100abe1ba24118a1e1f97ac1582c9589aec1cc44709d0b84a8f",
+        "size_bytes": 31230329
+      },
+      "ERR9830105": {
+        "path": "[redacted]/PRJEB53401/ERR9830105_parse.tsv",
+        "sha256": "6e41ded4c9966d0c55b5c4c11ed6cca811bda1e35192dc8e0173f63ba95c1c43",
+        "size_bytes": 73462759
+      },
+      "ERR9830106": {
+        "path": "[redacted]/PRJEB53401/ERR9830106_parse.tsv",
+        "sha256": "1bfa4ab9a21488e896d0cb515ed1f235ca8e135544b913341bc07e5326939d5c",
+        "size_bytes": 68819030
+      },
+      "ERR9830107": {
+        "path": "[redacted]/PRJEB53401/ERR9830107_parse.tsv",
+        "sha256": "496a4433f2447693c1a9b5a6c73fe0c02765bb90cc7b7df5855e0a393310b1d5",
+        "size_bytes": 67225824
+      },
+      "ERR9830109": {
+        "path": "[redacted]/PRJEB53401/ERR9830109_parse.tsv",
+        "sha256": "202bc30233b35f91c93a53deee2403421d854de3b0abe5eade0873f2d66c72de",
+        "size_bytes": 73472768
+      },
+      "ERR9830110": {
+        "path": "[redacted]/PRJEB53401/ERR9830110_parse.tsv",
+        "sha256": "e949ebacd02ef14af95680103357ccd45017e2314b05767af527ae8325506e92",
+        "size_bytes": 68030195
+      },
+      "ERR9830118": {
+        "path": "[redacted]/PRJEB53401/ERR9830118_parse.tsv",
+        "sha256": "7a1b0b3c10fbb7c2a2e7f65fe46441c3c634fd2ff3b3378de666eaef2a481fef",
+        "size_bytes": 59255994
+      },
+      "ERR9830120": {
+        "path": "[redacted]/PRJEB53401/ERR9830120_parse.tsv",
+        "sha256": "69be1fb1deff6ea203827c2ec89940fe96dc499782cd2f53fb7202a5c1b6720b",
+        "size_bytes": 140757551
+      },
+      "ERR9830123": {
+        "path": "[redacted]/PRJEB53401/ERR9830123_parse.tsv",
+        "sha256": "00abea8dd820ce10aa0bba88f190980edcaa9a93d4626fa20884ba6fc3e4fc9f",
+        "size_bytes": 121325878
+      },
+      "ERR9830125": {
+        "path": "[redacted]/PRJEB53401/ERR9830125_parse.tsv",
+        "sha256": "319e19794e27d60d7d73a8e41a729bebf3ed8fb4cdeab02282e05e8742c48e46",
+        "size_bytes": 62007193
+      },
+      "ERR9830127": {
+        "path": "[redacted]/PRJEB53401/ERR9830127_parse.tsv",
+        "sha256": "460ae2ee4e9d877ad085522d59d6571458379a4176199ee61de68990da684813",
+        "size_bytes": 149308703
+      },
+      "ERR9830128": {
+        "path": "[redacted]/PRJEB53401/ERR9830128_parse.tsv",
+        "sha256": "c2c2d7505a0a2a9f9235e41874bf8086de3ad01f4b956d19b7e74ef7bf4e451c",
+        "size_bytes": 45618208
+      },
+      "ERR9830129": {
+        "path": "[redacted]/PRJEB53401/ERR9830129_parse.tsv",
+        "sha256": "2f046285a2434b364ef054ad9eb87c130b9a264ae4ecad01cfcc79d9698af816",
+        "size_bytes": 30620178
+      },
+      "ERR9830130": {
+        "path": "[redacted]/PRJEB53401/ERR9830130_parse.tsv",
+        "sha256": "bc6a2937e4ada13f11ec1351c24deaac82a40c6c93c98f375dc84b83e266ccea",
+        "size_bytes": 89609732
+      },
+      "ERR9830131": {
+        "path": "[redacted]/PRJEB53401/ERR9830131_parse.tsv",
+        "sha256": "023966077c94f043a04c7bdebcee6559c02de9e36a329173f30f5adb3d56865e",
+        "size_bytes": 43297917
+      },
+      "ERR9830134": {
+        "path": "[redacted]/PRJEB53401/ERR9830134_parse.tsv",
+        "sha256": "25e06e50dac34e345920f9d4152d4b4fee49bde33e94e554247db391b12fe155",
+        "size_bytes": 58745799
+      },
+      "ERR9830135": {
+        "path": "[redacted]/PRJEB53401/ERR9830135_parse.tsv",
+        "sha256": "ac532a008cd46e3e731f01bbd0ab9847b2c8fe8ad8e6e5080c2af0474557690d",
+        "size_bytes": 57918204
+      },
+      "ERR9830137": {
+        "path": "[redacted]/PRJEB53401/ERR9830137_parse.tsv",
+        "sha256": "fdf344ed91ccf6e18ca8f2eb5c08b71fbb3911fd50127f52cd353f2f0159c656",
+        "size_bytes": 124668192
+      },
+      "ERR9830139": {
+        "path": "[redacted]/PRJEB53401/ERR9830139_parse.tsv",
+        "sha256": "e953fb7740d4f2d2963a73647bdccd50f5a762b3d9399ffe9898fd1e9855fec0",
+        "size_bytes": 69451214
+      },
+      "ERR9830140": {
+        "path": "[redacted]/PRJEB53401/ERR9830140_parse.tsv",
+        "sha256": "891b72cc1ae9a5c7256946c1de2d7166370641d90d1fbfd3295b57c88763d0bc",
+        "size_bytes": 128631049
+      },
+      "ERR9830142": {
+        "path": "[redacted]/PRJEB53401/ERR9830142_parse.tsv",
+        "sha256": "807d1c4227a0d81e9dd847a2f84a5948e81078ad754f769acdc34ec00bfea93d",
+        "size_bytes": 85738028
+      },
+      "ERR9830143": {
+        "path": "[redacted]/PRJEB53401/ERR9830143_parse.tsv",
+        "sha256": "281645e1acb2b812ffc102bf5b6c45d4b40db11be2e51781825f7989c84013f7",
+        "size_bytes": 164677887
+      },
+      "ERR9830144": {
+        "path": "[redacted]/PRJEB53401/ERR9830144_parse.tsv",
+        "sha256": "4559f1c4b73cb09d9e0507151743e56627a41d7e9e1926a92593db1e3d8a8827",
+        "size_bytes": 55108294
+      },
+      "ERR9830148": {
+        "path": "[redacted]/PRJEB53401/ERR9830148_parse.tsv",
+        "sha256": "ba6cf007b8962db2665160557add167eb4257206fd3aa8f0a9fc2de7120c6d1d",
+        "size_bytes": 65008081
+      },
+      "ERR9830150": {
+        "path": "[redacted]/PRJEB53401/ERR9830150_parse.tsv",
+        "sha256": "71f977bee64f11eea3b0b4b7d02641784a81a0d09055493ad6ae0d4b78441419",
+        "size_bytes": 133100370
+      },
+      "ERR9830151": {
+        "path": "[redacted]/PRJEB53401/ERR9830151_parse.tsv",
+        "sha256": "0f6041dd3ad2d1ee93d749d2f1c35f83546fec8141e6ef3b484805095af5fbad",
+        "size_bytes": 106667037
+      },
+      "ERR9830152": {
+        "path": "[redacted]/PRJEB53401/ERR9830152_parse.tsv",
+        "sha256": "4296a0e86bdd3b08c82d7e8c9515e2ea7db3262bbb1563d2f1b97361a8e98b49",
+        "size_bytes": 64212289
+      },
+      "ERR9830154": {
+        "path": "[redacted]/PRJEB53401/ERR9830154_parse.tsv",
+        "sha256": "0cdb806af58004ace8cce747dc539311c48461782610bce2079efc78bf066107",
+        "size_bytes": 80384367
+      },
+      "ERR9830156": {
+        "path": "[redacted]/PRJEB53401/ERR9830156_parse.tsv",
+        "sha256": "5d96f456d1de37d64dbd3423d8cf0bf05cc04e0332728c3f892011cc195d2816",
+        "size_bytes": 149125453
+      },
+      "ERR9830159": {
+        "path": "[redacted]/PRJEB53401/ERR9830159_parse.tsv",
+        "sha256": "f03629b50bbe52a8dbb301f56d6ac9ffc7ce7f897c0aa6ad6825c69d08bd68f9",
+        "size_bytes": 148688825
+      },
+      "ERR9830161": {
+        "path": "[redacted]/PRJEB53401/ERR9830161_parse.tsv",
+        "sha256": "13bac75b58c614c99faaac7d1e06017f3f8ef775df86128e8cf6f9546aed9908",
+        "size_bytes": 113972242
+      },
+      "ERR9830162": {
+        "path": "[redacted]/PRJEB53401/ERR9830162_parse.tsv",
+        "sha256": "d04bf3769dff0e5f71de883f41841c180624362dff5202a2e531fd407b3caed4",
+        "size_bytes": 93877293
+      },
+      "ERR9830163": {
+        "path": "[redacted]/PRJEB53401/ERR9830163_parse.tsv",
+        "sha256": "30c9bcf224ad76ff75e47dd83d808210947281762c4f28013ab822e1a03b16e2",
+        "size_bytes": 102673781
+      },
+      "ERR9830164": {
+        "path": "[redacted]/PRJEB53401/ERR9830164_parse.tsv",
+        "sha256": "fe89baf305185fdb14b2de3dbab4f2910571ab9565d746707cfaef12609945cb",
+        "size_bytes": 102774563
+      },
+      "ERR9830168": {
+        "path": "[redacted]/PRJEB53401/ERR9830168_parse.tsv",
+        "sha256": "0d9db8d8dfbe5ec71e5b571f6f8cb49e0f8ce4bb0b329fe6508fe42b5648248c",
+        "size_bytes": 76492354
+      },
+      "ERR9830169": {
+        "path": "[redacted]/PRJEB53401/ERR9830169_parse.tsv",
+        "sha256": "e960ed0d05dbee24d3e05946fbd492ff4f33b841db6f76b1680f57871967e3bb",
+        "size_bytes": 184449740
+      },
+      "ERR9830170": {
+        "path": "[redacted]/PRJEB53401/ERR9830170_parse.tsv",
+        "sha256": "622ea52f65337fe835622ed4cfbfed59b05f4eb61c3fe198b3bf9e4531274fd8",
+        "size_bytes": 147253047
+      },
+      "ERR9830171": {
+        "path": "[redacted]/PRJEB53401/ERR9830171_parse.tsv",
+        "sha256": "04e0aa19a577faa12a619445941b14f1cb125c94e4a97ef3170d41200664556c",
+        "size_bytes": 87934031
+      },
+      "ERR9830172": {
+        "path": "[redacted]/PRJEB53401/ERR9830172_parse.tsv",
+        "sha256": "cdef0eaf2e3307672a25f23b4197754ad0d2b4b8231c9194ec11de23c26351ca",
+        "size_bytes": 136383005
+      },
+      "ERR9830174": {
+        "path": "[redacted]/PRJEB53401/ERR9830174_parse.tsv",
+        "sha256": "7218724090139be6339be53e730917f4e0aa07a0011d7a3a888197a425b1caae",
+        "size_bytes": 33783760
+      },
+      "ERR9830178": {
+        "path": "[redacted]/PRJEB53401/ERR9830178_parse.tsv",
+        "sha256": "d0b50c01d1eee1548a4efd0e24536074f949bf160e39c31b2b8769073568f5de",
+        "size_bytes": 139536357
+      }
+    }
+  },
+  "outputs": {
+    "allele_counts.tsv.gz": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/allele_counts.tsv.gz",
+      "sha256": "204968fd87baab8c17bed3a329311edc918a5c99455dce978cc02b7b1b402a12",
+      "size_bytes": 7677904
+    },
+    "analysis_contract.yaml": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/analysis_contract.yaml",
+      "sha256": "7f7a4e046bac05e00f652f15cdbf894f154d710fa427a16a6524988bf008b7f6",
+      "size_bytes": 1289
+    },
+    "panel.tsv": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/panel.tsv",
+      "sha256": "646b841f44cfcb34e0804cf62471b08b48f845242bb0dec917ee3e7ac99d78ff",
+      "size_bytes": 1980170
+    },
+    "sample_manifest.tsv": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/sample_manifest.tsv",
+      "sha256": "2774d45221ad8a6b59e97daf809edf91568e797862ece947f5a80b891ab24e3f",
+      "size_bytes": 2196
+    },
+    "sample_species_manifest.tsv": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/sample_species_manifest.tsv",
+      "sha256": "94e39e915af3df5516e33c9659a3513f31901cbe38a201a38edf6e0dd07d0531",
+      "size_bytes": 1310
+    },
+    "species_selection.tsv": {
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/species_selection.tsv",
+      "sha256": "220cd5ab446e256779791d19c5d7d56d84790696a144dd6c11a8a975122997a6",
+      "size_bytes": 13391
+    }
+  },
+  "selection": {
+    "abundance_required": false,
+    "min_abundance_fraction_exclusive": null,
+    "min_observed_sites_per_sample": 100,
+    "min_total_depth_per_sample": 1000,
+    "note": "Pilot selection is phenotype-blind and must not be used as species-level biological ranking.",
+    "requested_species_id": "100144",
+    "rule": "common_to_all_samples_then_snv_coverage_and_optional_abundance_filter",
+    "selected_species": [
+      "100144"
+    ],
+    "species_limit": 1
+  },
+  "status": "complete"
+}

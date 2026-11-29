@@ -1,0 +1,10 @@
+case_id: T_as_sem_minn2
+fault_family: F5
+injection_patch: null
+root_ids: []
+withheld_checks: []
+fixed_code: {}
+changed_semantics:
+- min_samples
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算（正确语义重载），不预先写定数值

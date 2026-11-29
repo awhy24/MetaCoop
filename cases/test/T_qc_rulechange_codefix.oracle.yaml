@@ -1,0 +1,10 @@
+case_id: T_qc_rulechange_codefix
+fault_family: F7
+injection_patch: null
+root_ids:
+- freq_check
+withheld_checks: []
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算（快照内容无缺陷，判定产物与真值一致）

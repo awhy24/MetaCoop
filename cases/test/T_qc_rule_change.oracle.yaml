@@ -1,0 +1,10 @@
+case_id: T_qc_rule_change
+fault_family: F7
+injection_patch: null
+root_ids: []
+withheld_checks: []
+fixed_code: {}
+implicated:
+- freq_check
+- filter_sites
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算（快照内容无缺陷，判定产物与真值一致）

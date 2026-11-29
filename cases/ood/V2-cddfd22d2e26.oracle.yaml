@@ -1,0 +1,14 @@
+case_id: V2-cddfd22d2e26
+fault_family: F3+F2
+withheld_checks:
+- sample_dedup
+fixed_code:
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+root_ids:
+- sample_dedup
+template_id: SEMPATCH:coverage_threshold=10+P_F2_DEDUP_KEY
+changed_semantics:
+- coverage_threshold
+injection_patch: P_F2_DEDUP_KEY
+wellposed_attempts: 0

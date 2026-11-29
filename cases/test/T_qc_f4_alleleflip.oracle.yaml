@@ -1,0 +1,11 @@
+case_id: T_qc_f4_alleleflip
+fault_family: F4
+injection_patch: P_F4_ALLELE_FLIP
+root_ids:
+- read_counts
+withheld_checks:
+- read_counts
+fixed_code:
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

@@ -1,0 +1,51 @@
+{
+  "coordinate_convention": "GT-Pro dictionary/local_pos converted from 0-based to 1-based VCF coordinates",
+  "downstream": {
+    "n_pcs": 2,
+    "phenotype": {
+      "covariates": [],
+      "data_role": "synthetic_engineering_only_no_biological_interpretation",
+      "outcome": "engineering_outcome",
+      "outcome_type": "continuous",
+      "path": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/engineering_phenotypes.tsv"
+    }
+  },
+  "environment_type": "host_associated",
+  "host_or_contaminant_reference": {
+    "path": "not_recorded",
+    "version": "see preprocessing manifest"
+  },
+  "inputs": {
+    "allele_counts": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/allele_counts.tsv.gz",
+    "panel": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/panel.tsv",
+    "sample_manifest": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/sample_manifest.tsv",
+    "sample_species_manifest": "[redacted]/07_results/end_to_end_hpc/frozen_release/REAL_DOWNSTREAM_run_005/normalized/sample_species_manifest.tsv"
+  },
+  "microbial_reference": {
+    "path": "[redacted]/variants_main.covered.hq.snp_dict.tsv",
+    "version": "20190723_881species"
+  },
+  "output_version": "real_downstream_v1",
+  "project_id": "real_downstream_engineering",
+  "qc_thresholds": {
+    "common_min_maf": 0.05,
+    "dominant_allele_fraction": 0.9,
+    "min_alt_count": 2,
+    "min_depth": 5,
+    "min_informative_snv": 100,
+    "min_ref_count": 2,
+    "min_sample_calls": 1,
+    "min_sample_species_calls": 3,
+    "mixed_min_minor_fraction": 0.1,
+    "quasi_phaseable_informative_fraction": 0.8,
+    "variant_min_call_rate": 0.1
+  },
+  "random_seed": 20261104,
+  "read_layout": "paired",
+  "sequencing_platform": "Illumina",
+  "snv_caller": {
+    "adapter": "gtpro_parsed_biallelic_counts_v1",
+    "name": "GT-Pro",
+    "version": "1.0.1"
+  }
+}

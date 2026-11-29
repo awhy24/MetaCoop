@@ -1,0 +1,14 @@
+case_id: V2-a2252c99922e
+fault_family: F3+F4
+withheld_checks:
+- read_counts
+fixed_code:
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+root_ids:
+- read_counts
+template_id: SEMPATCH:coverage_threshold=30+P_F4_ALLELE_FLIP
+changed_semantics:
+- coverage_threshold
+injection_patch: P_F4_ALLELE_FLIP
+wellposed_attempts: 0

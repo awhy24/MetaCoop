@@ -1,0 +1,12 @@
+case_id: T_as_comp_match_flip
+fault_family: F5
+injection_patch: P_COMP_ASSOC2
+root_ids:
+- id_match
+- model_fit
+withheld_checks: []
+fixed_code:
+  id_match: tasks/association.py:id_match@fixed
+  model_fit: tasks/association.py:model_fit@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

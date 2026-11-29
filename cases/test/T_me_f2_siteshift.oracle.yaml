@@ -1,0 +1,10 @@
+case_id: T_me_f2_siteshift
+fault_family: F2
+injection_patch: P_F2_META_SITE_SHIFT
+root_ids:
+- read_effects
+withheld_checks: []
+fixed_code:
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

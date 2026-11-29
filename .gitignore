@@ -1,0 +1,23 @@
+# 运行产物与缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 产物与结果（results/ 是论文证据，必须保留；只忽略临时目录）
+tmp/
+.tmp/
+*.log
+
+# 环境（依赖版本记录在 configs/env.lock.yaml）
+envs/
+.conda/
+
+# v2 新增：密钥与本地私有文件
+configs/local_secrets.sh
+*.bak
+oracle_private/
+
+# A5 Snakemake 临时工作目录（每次运行重建）
+results/v2/a5_workdirs/

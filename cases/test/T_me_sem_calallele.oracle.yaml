@@ -1,0 +1,10 @@
+case_id: T_me_sem_calallele
+fault_family: F4
+injection_patch: null
+root_ids: []
+withheld_checks: []
+fixed_code: {}
+changed_semantics:
+- calibration_allele
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算（正确语义重载），不预先写定数值

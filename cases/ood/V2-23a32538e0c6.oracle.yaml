@@ -1,0 +1,17 @@
+case_id: V2-23a32538e0c6
+fault_family: F3+F1
+withheld_checks:
+- export_matrix
+- freq_check
+fixed_code:
+  export_matrix: tasks/qc.py:export_matrix@fixed
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+root_ids:
+- export_matrix
+- freq_check
+template_id: COMP:P_F3_ZERO_FILL+P_F1_EXPORT_SCHEMA
+injection_patches:
+- P_F3_ZERO_FILL
+- P_F1_EXPORT_SCHEMA
+wellposed_attempts: 0

@@ -1,0 +1,117 @@
+workflow_id: association_evo
+version: 1
+dataset_id: synthetic_fixed_seed
+split: dev
+seed: 20261125
+env_version: env/metacoop-python311
+semantics:
+  join_mode: by_sample_id
+  outcome_type: continuous
+  primary_model: dosage
+  responder_definition: not_applicable_continuous
+  model_event_direction: alt_increases
+  effect_scale: mean_diff
+  frequency_definition: alt_count/depth
+  missing_strategy: na_not_zero
+  coverage_threshold: 5
+  reference_version: uhgg_v3.0
+  test_family: estimable_primary_model_sites
+  filter_order: inclusion_then_association_then_bh
+  discovery_q: 0.05
+  covariate_model_version: cov_v1
+  inclusion_criteria: complete_cases_with_outcome_and_covariates
+  min_samples: 8
+  min_carriers: 3
+  min_noncarriers: 3
+  min_outcome_events: 3
+  min_outcome_non_events: 3
+artifacts:
+  freq_raw@1: { schema_ref: freq/v1 }
+  clinical_raw@1: { schema_ref: clinical/v1 }
+  freq@1: { schema_ref: freq/v1 }
+  clinical@1: { schema_ref: clinical/v1 }
+  matched@1: { schema_ref: matched/v1 }
+  included@1: { schema_ref: matched/v1 }
+  modeled@1: { schema_ref: matched/v1 }
+  assoc_effects@1: { schema_ref: effects/v1 }
+  assoc_diagnostics@1: { schema_ref: record/v1 }
+  assoc_q@1: { schema_ref: effects/v1 }
+  assoc_report@1: { schema_ref: record/v1 }
+tasks:
+  - id: read_qc_freq
+    code_version: tasks/association.py:read_qc_freq@1
+    inputs: [freq_raw@1]
+    outputs: [freq@1]
+    projection:
+      frequency_definition: cohort_A
+      missing_strategy: cohort_A
+    contracts: [K02, K03]
+  - id: read_clinical
+    code_version: tasks/association.py:read_clinical@1
+    inputs: [clinical_raw@1]
+    outputs: [clinical@1]
+    projection: { join_mode: cohort_A }
+  - id: id_match
+    code_version: tasks/association.py:id_match@1
+    inputs: [freq@1, clinical@1]
+    outputs: [matched@1]
+    projection: { join_mode: cohort_A }
+    contracts: [K01]
+  - id: cohort_include
+    code_version: tasks/association.py:cohort_include@1
+    inputs: [matched@1]
+    outputs: [included@1]
+    projection:
+      covariate_model_version: cohort_A
+      inclusion_criteria: cohort_A
+    contracts: [K07]
+  - id: covariate_process
+    code_version: tasks/association.py:covariate_process@1
+    inputs: [included@1]
+    outputs: [modeled@1]
+    projection: { covariate_model_version: cohort_A }
+  - id: model_fit
+    code_version: tasks/association.py:model_fit@1
+    inputs: [modeled@1]
+    outputs: [assoc_effects@1]
+    projection:
+      outcome_type: cohort_A
+      primary_model: cohort_A
+      model_event_direction: cohort_A
+      effect_scale: cohort_A
+      min_samples: cohort_A
+      min_carriers: cohort_A
+      min_noncarriers: cohort_A
+      min_outcome_events: cohort_A
+      min_outcome_non_events: cohort_A
+    contracts: [K04, K05, K07, K12, K15]
+  - id: diagnose
+    code_version: tasks/association.py:diagnose@1
+    inputs: [assoc_effects@1]
+    outputs: [assoc_diagnostics@1]
+    projection: { outcome_type: cohort_A }
+  - id: fdr
+    code_version: tasks/association.py:fdr@1
+    inputs: [assoc_effects@1]
+    outputs: [assoc_q@1]
+    projection:
+      test_family: cohort_A
+      filter_order: cohort_A
+    contracts: [K06, K11]
+  - id: report
+    code_version: tasks/association.py:report@1
+    inputs: [assoc_q@1, assoc_diagnostics@1]
+    outputs: [assoc_report@1]
+    projection:
+      covariate_model_version: cohort_A
+      inclusion_criteria: cohort_A
+control:
+  - [read_qc_freq, id_match]
+  - [read_clinical, id_match]
+  - [id_match, cohort_include]
+  - [cohort_include, covariate_process]
+  - [covariate_process, model_fit]
+  - [model_fit, diagnose]
+  - [model_fit, fdr]
+  - [diagnose, report]
+  - [fdr, report]

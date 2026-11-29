@@ -1,0 +1,18 @@
+case_id: V2-046d7a0ed08c
+fault_family: F4+F1
+withheld_checks:
+- calibrate_effects
+- harmonize_alleles
+- read_effects
+fixed_code:
+  harmonize_alleles: tasks/meta.py:harmonize_alleles@fixed
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- harmonize_alleles
+- read_effects
+template_id: COMP:P_F4_HARMONIZE_SWAP_NOFLIP+P_F1_INVALID_SE
+injection_patches:
+- P_F4_HARMONIZE_SWAP_NOFLIP
+- P_F1_INVALID_SE
+wellposed_attempts: 0

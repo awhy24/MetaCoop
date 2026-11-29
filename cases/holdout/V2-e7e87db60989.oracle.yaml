@@ -1,0 +1,17 @@
+case_id: V2-e7e87db60989
+fault_family: F4
+withheld_checks:
+- calibrate_effects
+- harmonize_alleles
+fixed_code:
+  calibrate_effects: tasks/meta.py:calibrate_effects@fixed
+  harmonize_alleles: tasks/meta.py:harmonize_alleles@fixed
+implicated: []
+root_ids:
+- calibrate_effects
+- harmonize_alleles
+template_id: COMP:P_F4_CALIBRATE_NO_FLIP+P_F4_HARMONIZE_SWAP_NOFLIP
+injection_patches:
+- P_F4_CALIBRATE_NO_FLIP
+- P_F4_HARMONIZE_SWAP_NOFLIP
+wellposed_attempts: 3

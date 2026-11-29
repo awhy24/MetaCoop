@@ -1,0 +1,8 @@
+case_id: C001_f3_zero_fill
+fault_family: F3
+injection_patch: P_F3_ZERO_FILL
+root_ids: [freq_check]
+withheld_checks: [freq_check]
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+independent_truth: 逐 (sample_id, site) 的 callable 掩码与保留集合，由独立实现计算

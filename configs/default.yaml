@@ -1,0 +1,39 @@
+seed: 20261125
+budgets:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3
+  wall_clock_seconds: 900
+  max_api_calls_per_case: 20
+  max_tokens_per_case: 200000
+model:
+  name: deepseek-flash
+  version: pinned_in_runs_jsonl
+environment:
+  env_name: metacoop
+  python: "3.11"
+  lock_file: env.lock.yaml
+data:
+  mode: synthetic_fixed_seed
+  generator_seed: 20261125
+  cohorts: [A, B, C]
+  n_samples_per_cohort: 12
+  n_species: 1
+  n_sites: 8
+  upstream_truth: null
+  assoc:
+    n_samples: 48
+    n_sites: 12
+    n_causal: 2
+    effect_size: 2.5
+    carrier_prevalence: 0.5
+    outcome_type: continuous
+  meta:
+    n_sites: 10
+    n_causal: 2
+    effect_size: 0.8
+    allele_orientations: {A: alt, B: ref, C: alt}
+upstream_reference:
+  host: null
+  path: null
+  version: null
+  access: read_only

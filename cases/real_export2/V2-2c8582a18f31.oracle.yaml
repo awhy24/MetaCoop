@@ -1,0 +1,13 @@
+case_id: V2-2c8582a18f31
+fault_family: F2
+withheld_checks:
+- sample_dedup
+fixed_code:
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+root_ids:
+- sample_dedup
+template_id: PATCH:P_F2_DEDUP_KEY
+injection_patch: P_F2_DEDUP_KEY
+dataset_id: real_export_remote_run006_contig2
+wellposed_attempts: 0

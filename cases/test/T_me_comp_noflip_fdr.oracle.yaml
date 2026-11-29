@@ -1,0 +1,12 @@
+case_id: T_me_comp_noflip_fdr
+fault_family: F4
+injection_patch: P_COMP_META
+root_ids:
+- calibrate_effects
+- meta_fdr
+withheld_checks: []
+fixed_code:
+  calibrate_effects: tasks/meta.py:calibrate_effects@fixed
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

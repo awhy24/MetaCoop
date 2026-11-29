@@ -1,0 +1,11 @@
+case_id: V2-78650299a3b3
+fault_family: F3
+withheld_checks: []
+fixed_code: {}
+implicated: []
+root_ids: []
+template_id: SEM:covthr=10@qc
+changed_semantics:
+- coverage_threshold
+dataset_id: real_export_remote_run006
+wellposed_attempts: 0

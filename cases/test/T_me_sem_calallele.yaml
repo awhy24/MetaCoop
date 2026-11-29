@@ -1,0 +1,30 @@
+case_id: T_me_sem_calallele
+workflow_id: meta
+dataset_id: synthetic_fixed_seed
+split: test
+seed: 20261125
+fault_family: F4
+severity: silent
+withheld_checks: []
+fault_semantics:
+  calibration_allele: ref
+changed_semantics:
+- calibration_allele
+target_semantics:
+  cohort_set:
+  - A
+  - B
+  - C
+  reference_version: uhgg_v3.0
+  calibration_allele: alt
+  effect_direction: alt_effect
+  effect_scale: log_odds
+  test_family: estimable_meta_sites
+  filter_order: calibration_then_meta_then_bh
+  discovery_q: 0.05
+expected_artifacts: []
+expected_checks: []
+allowed_tolerance: 0.0
+budget:
+  max_diagnosis_rounds: 2
+  max_tool_retries: 3

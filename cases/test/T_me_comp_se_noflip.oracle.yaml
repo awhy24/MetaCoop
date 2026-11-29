@@ -1,0 +1,14 @@
+case_id: T_me_comp_se_noflip
+fault_family: F4
+injection_patch: P_COMP_META2
+root_ids:
+- calibrate_effects
+- read_effects
+withheld_checks:
+- read_effects
+- calibrate_effects
+fixed_code:
+  read_effects: tasks/meta.py:read_effects@fixed
+  calibrate_effects: tasks/meta.py:calibrate_effects@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

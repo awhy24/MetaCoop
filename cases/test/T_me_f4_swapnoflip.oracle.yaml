@@ -1,0 +1,10 @@
+case_id: T_me_f4_swapnoflip
+fault_family: F4
+injection_patch: P_F4_HARMONIZE_SWAP_NOFLIP
+root_ids:
+- harmonize_alleles
+withheld_checks: []
+fixed_code:
+  harmonize_alleles: tasks/meta.py:harmonize_alleles@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

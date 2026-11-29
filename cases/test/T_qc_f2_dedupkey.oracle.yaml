@@ -1,0 +1,11 @@
+case_id: T_qc_f2_dedupkey
+fault_family: F2
+injection_patch: P_F2_DEDUP_KEY
+root_ids:
+- sample_dedup
+withheld_checks:
+- sample_dedup
+fixed_code:
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

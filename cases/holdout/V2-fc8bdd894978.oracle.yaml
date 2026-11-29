@@ -1,0 +1,10 @@
+case_id: V2-fc8bdd894978
+fault_family: F3
+withheld_checks: []
+fixed_code: {}
+implicated: []
+root_ids: []
+template_id: SEM:covthr=10@qc
+changed_semantics:
+- coverage_threshold
+wellposed_attempts: 0

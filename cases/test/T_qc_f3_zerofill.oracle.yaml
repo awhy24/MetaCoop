@@ -1,0 +1,11 @@
+case_id: T_qc_f3_zerofill
+fault_family: F3
+injection_patch: P_F3_ZERO_FILL
+root_ids:
+- freq_check
+withheld_checks:
+- freq_check
+fixed_code:
+  freq_check: tasks/qc.py:freq_check@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

@@ -1,0 +1,14 @@
+case_id: T_qc_comp_f2_f4
+fault_family: F2
+injection_patch: P_COMP_QC2
+root_ids:
+- read_counts
+- sample_dedup
+withheld_checks:
+- sample_dedup
+- read_counts
+fixed_code:
+  sample_dedup: tasks/qc.py:sample_dedup@fixed
+  read_counts: tasks/qc.py:read_counts@fixed
+implicated: []
+independent_truth: 由 benchmark/oracle.py 在评测时独立计算，不预先写定数值

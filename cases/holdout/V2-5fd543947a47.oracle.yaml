@@ -1,0 +1,15 @@
+case_id: V2-5fd543947a47
+fault_family: F2+F1
+withheld_checks: []
+fixed_code:
+  fdr: tasks/association.py:fdr@fixed
+  id_match: tasks/association.py:id_match@fixed
+implicated: []
+root_ids:
+- fdr
+- id_match
+template_id: COMP:P_F2_ID_MATCH_POSITIONAL+P_F1_ASSOC_STATUS
+injection_patches:
+- P_F2_ID_MATCH_POSITIONAL
+- P_F1_ASSOC_STATUS
+wellposed_attempts: 0

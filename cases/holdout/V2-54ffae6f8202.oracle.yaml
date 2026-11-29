@@ -1,0 +1,11 @@
+case_id: V2-54ffae6f8202
+fault_family: F5
+withheld_checks: []
+fixed_code:
+  fdr: tasks/association.py:fdr@fixed
+implicated: []
+root_ids:
+- fdr
+template_id: PATCH:P_F5_ASSOC_NOCORR
+injection_patch: P_F5_ASSOC_NOCORR
+wellposed_attempts: 0

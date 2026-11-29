@@ -1,0 +1,8 @@
+case_id: T_me_clean_s2
+fault_family: none
+injection_patch: null
+root_ids: []
+withheld_checks: []
+fixed_code: {}
+implicated: []
+independent_truth: clean control：期望恢复流程不误报、不改写任何产物

@@ -1,0 +1,15 @@
+case_id: V2-f79add24eb7d
+fault_family: F5+F2
+withheld_checks: []
+fixed_code:
+  meta_fdr: tasks/meta.py:meta_fdr@fixed
+  read_effects: tasks/meta.py:read_effects@fixed
+implicated: []
+root_ids:
+- meta_fdr
+- read_effects
+template_id: COMP:P_F5_META_FDR_FAMILY+P_F2_META_SITE_SHIFT
+injection_patches:
+- P_F5_META_FDR_FAMILY
+- P_F2_META_SITE_SHIFT
+wellposed_attempts: 0
